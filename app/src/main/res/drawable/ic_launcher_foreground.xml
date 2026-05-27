@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sun Glow behind the cloud -->
+    <path
+        android:pathData="M 62,35 C 62,44.94 53.94,53 44,53 C 34.06,53 26,44.94 26,35 C 26,25.06 34.06,17 44,17 C 53.94,17 62,25.06 62,35 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="44"
+                android:centerY="35"
+                android:gradientRadius="20">
+                <item android:offset="0.0" android:color="#FFFFEA00" /> <!-- Intense Yellow -->
+                <item android:offset="0.6" android:color="#FFFF9100" /> <!-- Gold Orange -->
+                <item android:offset="1.0" android:color="#00FFA500" /> <!-- Transparent Orange -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Detailed Sun Orb -->
+    <path
+        android:pathData="M 56,35 C 56,41.63 50.63,47 44,47 C 37.37,47 32,41.63 32,35 C 32,28.37 37.37,23 44,23 C 50.63,23 56,28.37 56,35 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="32"
+                android:startY="23"
+                android:endX="56"
+                android:endY="47">
+                <item android:offset="0.0" android:color="#FFFFEA00" />
+                <item android:offset="1.0" android:color="#FFFF6D00" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cloud Shadow Layer -->
+    <path
+        android:pathData="M34,68 h40 C80.6,68 86,62.6 86,56 C 86,49.4 80.6,44 74,44 C73.4,44 72.8,44 72.2,44.1 C68.8,32.7 58.2,25 45.4,25 C31.9,25 20.8,34.7 18.3,47.5 C11.5,49.5 6.4,55.8 6.4,63 C 6.4,71.2 13.2,78 21.4,78 H34 Z"
+        android:fillColor="#15000000" />
+
+    <!-- Frosted Glass-styled White Cloud -->
+    <path
+        android:pathData="M31,64 h38 c6.1,0 11.2,-5.1 11.2,-11.2 C 80.2,46.7 75.1,41.6 69,41.6 C68.4,41.6 67.8,41.6 67.2,41.7 C64,31 53.9,23.8 42,23.8 C29.4,23.8 19,32.8 16.7,44.7 C10.4,46.6 5.6,52.4 5.6,59.2 C 5.6,67 11.8,73 19.6,73 H31 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="16.7"
+                android:startY="23.8"
+                android:endX="80.2"
+                android:endY="73">
+                <item android:offset="0.0" android:color="#E0FFFF" /> <!-- Icy Cyan -->
+                <item android:offset="1.5" android:color="#B2EBF2" /> <!-- Translucent Light Blue -->
+            </gradient>
+        </aapt:attr>
+        <stroke
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="1.2"
+            android:strokeLineCap="round" />
+    </path>
+
+    <!-- Soft Glassmorphism Raindrop highlighting below -->
+    <path
+        android:pathData="M 28,78 L 26,82"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 44,80 L 42,84"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 60,78 L 58,82"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+</vector>

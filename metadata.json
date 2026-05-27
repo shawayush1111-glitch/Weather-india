@@ -1,0 +1,6 @@
+{
+  "name": "Weather India",
+  "description": "A smooth, glassmorphic weather app showing live forecasts across India with custom location alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
